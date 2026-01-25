@@ -79,9 +79,15 @@ Example Format:
 📌 Project Workflow
 
 1.Load the TMDB datasets
+
 2.Merge movie and credits data
+
 3.Select important columns
+
 4.Data cleaning and feature engineering
+
 5.Convert text data into vectors using CountVectorizer
+
 6.Calculate similarity using Cosine Similarity
+
 7.Recommend top similar movies based on input
